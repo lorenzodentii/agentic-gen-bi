@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-community
+pandas
+python-dotenv
+openai
+langgraph
+matplotlib
+seaborn
+flask
+numpy
