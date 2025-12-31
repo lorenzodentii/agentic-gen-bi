@@ -1,3 +1,5 @@
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
@@ -33,11 +35,20 @@ def generate_sales_chart(python_code: str, chart_type: str, title: str, x_label:
         exec(python_code, {}, local_vars)
         data = local_vars.get('data')
 
+        # Fallback: se 'data' non esiste, controlla se è stato usato 'result'
         if data is None:
-            return "Errore: Il codice Python non ha prodotto una variabile 'data'."
+            data = local_vars.get('result')
+
+        if data is None:
+            return "Errore: Il codice Python non ha prodotto una variabile 'data' (o 'result')."
 
         if isinstance(data, (pd.Series, pd.DataFrame)) and data.empty:
              return "Errore: I dati per il grafico sono vuoti."
+
+        # FIX: Converti PeriodIndex in stringhe per evitare errori di plotting con Seaborn/Matplotlib
+        # Questo risolve l'errore "Invalid object type at position 0" quando si usa dt.to_period('M')
+        if hasattr(data, 'index') and (isinstance(data.index, pd.PeriodIndex) or pd.api.types.is_period_dtype(data.index)):
+            data.index = data.index.astype(str)
 
         # Configura lo stile
         sns.set_theme(style="whitegrid")
@@ -87,9 +98,10 @@ def generate_sales_chart(python_code: str, chart_type: str, title: str, x_label:
 
         print(f"[TOOL LOG] Chart saved to: {filepath}")
 
-        # Restituisci il tag HTML (percorso assoluto per il server Flask)
+        # Restituisci il tag HTML
         # Aggiungiamo un timestamp alla query string per evitare caching
-        return f'<div class="chart-container"><img src="/charts/{filename}?t={timestamp}" alt="{title}" style="max-width: 100%; height: auto;" /></div>'
+        img_tag = f'<img src="/charts/{filename}?t={timestamp}" alt="{title}" class="chart-image" />'
+        return f"Grafico generato correttamente. DEVI includere questo tag HTML nella tua risposta finale per mostrarlo all'utente: {img_tag}"
 
     except Exception as e:
         print(f"[TOOL LOG] Error generating chart: {e}")
