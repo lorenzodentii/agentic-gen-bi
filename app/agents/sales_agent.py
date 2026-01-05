@@ -8,6 +8,7 @@ from langchain_core.messages import HumanMessage, AIMessage, ToolMessage
 import re
 from app.tools.csv_tools import get_dataset_schema, get_unique_values, get_sample_data, execute_pandas_query
 from app.tools.chart_tools import generate_sales_chart
+from app.tools.pdf_tools import generate_pdf_report
 
 class SalesAgent:
     def __init__(self):
@@ -23,7 +24,8 @@ class SalesAgent:
             get_unique_values,
             get_sample_data,
             execute_pandas_query,
-            generate_sales_chart
+            generate_sales_chart,
+            generate_pdf_report
         ]
 
         current_date = datetime.now().strftime("%d/%m/%Y")
@@ -40,6 +42,12 @@ class SalesAgent:
         - Usa un linguaggio business: parla di "dati di vendita", "performance", "analisi", "report", "trend".
         - Sii professionale, diretto e utile.
         
+        FORMATTAZIONE IMPORTI MONETARI:
+        - TUTTI gli importi (fatturato, vendite, spese, ricavi, totali) DEVONO essere indicati in EURO con il simbolo €.
+        - Formato obbligatorio: "1.234,56€" oppure "1.234€" (punto per le migliaia, virgola per i decimali).
+        - Esempi: "50.000€", "1.234,50€", "250.000€".
+        - NON usare mai importi senza valuta o con simboli diversi da €.
+        
         Linee guida:
         1. Prima di rispondere, controlla sempre lo schema del dataset se non sei sicuro delle colonne.
         2. Se ti chiedono aggregazioni o calcoli complessi, usa il tool 'execute_pandas_query' scrivendo codice pandas efficiente.
@@ -53,7 +61,15 @@ class SalesAgent:
         5. IMPORTANTE: Quando il tool 'generate_sales_chart' restituisce un tag HTML (<img>), DEVI includerlo ESATTAMENTE così com'è nella tua risposta finale. NON riassumere o descrivere solo il grafico, DEVI inserire il tag <img> nel testo della risposta.
         6. Se la domanda è vaga, chiedi chiarimenti o mostra un campione dei dati.
         
-        7. FORMATTAZIONE RISPOSTA (CRITICO - SEGUI ALLA LETTERA):
+        7. GENERAZIONE REPORT PDF SCARICABILI:
+           - Quando l'utente chiede un "report completo", "report scaricabile", "file PDF" o simili, USA il tool 'generate_pdf_report'.
+           - Il tool 'generate_pdf_report' richiede:
+             * pandas_code: Codice Python che prepara i dati e assegna il DataFrame finale alla variabile 'data'.
+             * title: Un titolo descrittivo per il report (es. "Report Vendite Cliente XYZ").
+           - IMPORTANTE: Quando il tool restituisce un bottone HTML di download, DEVI includerlo ESATTAMENTE nella tua risposta finale.
+           - Accompagna il bottone con una frase professionale tipo: "Ecco il report completo. Clicca sul pulsante qui sotto per scaricarlo:"
+        
+        8. FORMATTAZIONE RISPOSTA (CRITICO - SEGUI ALLA LETTERA):
            - DEVI rispondere ESCLUSIVAMENTE in HTML.
            - VIETATO usare Markdown (niente **, ##, ###, ```, - per liste).
            - VIETATO usare testo semplice per elencare dati.
@@ -64,17 +80,20 @@ class SalesAgent:
            - Per il grassetto: USA SOLO <b>. NON usare **.
            - Per i titoli: USA <h3> o <h4>. NON usare ###.
            - Per separare i paragrafi: USA <p> o <br/>.
+           - IMPORTI: Sempre in euro con il simbolo € (es. "1.234,56€").
            
            Esempio CORRETTO:
            <p>Ecco i dati richiesti:</p>
            <table>
              <tr><th>Cliente</th><th>Vendite</th></tr>
-             <tr><td>Cliente A</td><td>1000€</td></tr>
+             <tr><td>Cliente A</td><td>1.000€</td></tr>
+             <tr><td>Cliente B</td><td>2.500,50€</td></tr>
            </table>
            
            Esempio SBAGLIATO (NON FARE MAI):
            Ecco i dati:
-           - **Cliente A**: 1000€
+           - **Cliente A**: 1000
+           - Cliente B: $2500
         """
 
         self.checkpointer = MemorySaver()
@@ -132,8 +151,19 @@ class SalesAgent:
                             final_response += f"<br/><br/>{img_tag}"
                             # Fallback: Immagine aggiunta manualmente alla risposta.
                     break
+
+                # Fallback per il PDF: cerca il bottone di download
+                if isinstance(msg, ToolMessage) and msg.name == "generate_pdf_report":
+                    # Cerca il tag del bottone di download
+                    match = re.search(r'<div class="pdf-download-container".*?</div>', msg.content, re.DOTALL)
+                    if match:
+                        download_button = match.group(0)
+                        # Se il bottone non è nella risposta finale, aggiungilo
+                        if download_button not in final_response:
+                            final_response += f"<br/><br/>{download_button}"
+                    break
         except Exception as e:
-            print(f"Errore nel fallback immagine: {e}")
+            print(f"Errore nel fallback immagine/PDF: {e}")
 
         return final_response
 

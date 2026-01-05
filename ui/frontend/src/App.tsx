@@ -15,10 +15,17 @@ const renderContent = (content: string) => {
     // Cerca src="/charts/..." e aggiungi l'URL del backend
     let processed = html.replace(/src="\/charts\//g, 'src="http://127.0.0.1:5000/charts/');
 
+    // Sostituisci i percorsi relativi dei PDF con percorsi assoluti
+    // Cerca href="/downloads/reports/..." e aggiungi l'URL del backend
+    processed = processed.replace(/href="\/downloads\/reports\//g, 'href="http://127.0.0.1:5000/downloads/reports/');
+
+    // Retrocompatibilità per vecchi link (opzionale, ma utile)
+    processed = processed.replace(/href="\/static\/reports\//g, 'href="http://127.0.0.1:5000/downloads/reports/');
+
     // Sanitizza l'HTML per sicurezza
     return DOMPurify.sanitize(processed, {
-      ADD_TAGS: ['img', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'ul', 'li', 'b', 'strong', 'i', 'em', 'br', 'p', 'div', 'span', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6'],
-      ADD_ATTR: ['src', 'alt', 'class', 'border', 'style']
+      ADD_TAGS: ['img', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'ul', 'li', 'b', 'strong', 'i', 'em', 'br', 'p', 'div', 'span', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'a'],
+      ADD_ATTR: ['src', 'alt', 'class', 'border', 'style', 'href', 'target', 'download', 'onmouseover', 'onmouseout']
     });
   };
 

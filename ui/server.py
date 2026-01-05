@@ -72,7 +72,10 @@ def serve_charts(filename):
     charts_dir = os.path.join(BASE_DIR, 'charts')
     return send_from_directory(charts_dir, filename)
 
-if __name__ == '__main__':
-    print(f"Avvio server Flask su http://127.0.0.1:5000")
-    app.run(debug=True, port=5000)
+# Route per servire i report PDF generati
+@app.route('/downloads/reports/<path:filename>')
+def serve_reports(filename):
+    reports_dir = os.path.join(BASE_DIR, 'static', 'reports')
+    # as_attachment=True forza il browser a scaricare il file
+    return send_from_directory(reports_dir, filename, as_attachment=True)
 

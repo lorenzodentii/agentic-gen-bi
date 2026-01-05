@@ -10,3 +10,4 @@ seaborn
 flask
 numpy
 flask-cors
+reportlab
