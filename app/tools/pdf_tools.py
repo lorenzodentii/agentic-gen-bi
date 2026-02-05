@@ -5,11 +5,7 @@ from reportlab.lib.pagesizes import letter, landscape
 from reportlab.platypus import SimpleDocTemplate, Table, TableStyle, Paragraph, Spacer
 from reportlab.lib import colors
 from reportlab.lib.styles import getSampleStyleSheet
-from app.tools.csv_tools import SalesDataManager  # Importa il manager del dataset
-
-# Inizializza il manager per accedere al dataframe
-data_manager = SalesDataManager()
-df = data_manager.df
+from langchain.tools import tool
 
 # Cartella per i file statici (assicurati che sia esposta dal tuo server web)
 # Calcoliamo il percorso assoluto della root del progetto
@@ -18,20 +14,32 @@ OUTPUT_REL_DIR = "static/reports"
 OUTPUT_DIR = os.path.join(BASE_DIR, OUTPUT_REL_DIR)
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+@tool
 def generate_pdf_report(pandas_code: str, title: str = "Report Dati") -> str:
     """
     Genera un PDF scaricabile eseguendo codice pandas.
+    IMPORTANTE: Il codice deve importare il dataset necessario all'inizio.
+
     Args:
-        pandas_code: Codice Python/Pandas che deve assegnare il risultato finale (DataFrame) alla variabile 'data'.
+        pandas_code: Codice Python/Pandas che deve:
+                     1. Importare il data manager necessario (es: from app.tools.csv_tools import logistics_data_manager)
+                     2. Ottenere il dataframe (es: df = logistics_data_manager.get_df())
+                     3. Assegnare il risultato finale (DataFrame) alla variabile 'data'
         title: Il titolo da dare al documento PDF.
+
     Returns:
         Un link HTML <a> al file generato.
+
+    Esempio di codice:
+        from app.tools.csv_tools import logistics_data_manager
+        df = logistics_data_manager.get_df()
+        data = df[df['Shipping_Status'] == 'Delivered']
     """
-    local_vars = {"df": df, "pd": pd}
+    local_vars = {"pd": pd}
 
     try:
         # Esegue il codice per ottenere i dati completi
-        exec(pandas_code, {}, local_vars)
+        exec(pandas_code, {"__builtins__": __builtins__}, local_vars)
 
         if "data" not in local_vars or not isinstance(local_vars["data"], pd.DataFrame):
             return "Errore: Il codice pandas deve assegnare un DataFrame alla variabile 'data'."

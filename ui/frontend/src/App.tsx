@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, Bot, User, Loader2, Sparkles, BarChart3, PieChart, LineChart, Copy, Check } from 'lucide-react';
+import { Send, Bot, User, Loader2, Sparkles, BarChart3, PieChart, LineChart, Copy, Check, Plus } from 'lucide-react';
 import DOMPurify from 'dompurify';
 
 interface Message {
@@ -124,7 +124,13 @@ const MessageBubble = ({ msg }: { msg: Message }) => {
   );
 };
 
+// Funzione per generare un session_id univoco
+const generateSessionId = () => {
+  return `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+};
+
 function App() {
+  const [sessionId, setSessionId] = useState<string>(() => generateSessionId());
   const [messages, setMessages] = useState<Message[]>([
     { role: 'ai', content: 'Ciao! Sono il tuo assistente BI intelligente. Posso aiutarti ad analizzare dati, generare report e fornire insights approfonditi. Come posso supportarti oggi?' }
   ]);
@@ -154,7 +160,10 @@ function App() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ message: userMessage }),
+        body: JSON.stringify({
+          message: userMessage,
+          session_id: sessionId
+        }),
       });
 
       if (!response.ok) {
@@ -176,9 +185,25 @@ function App() {
     sendMessage(input);
   };
 
+  const handleNewChat = () => {
+    // Genera un nuovo session_id
+    const newSessionId = generateSessionId();
+    setSessionId(newSessionId);
+
+    // Reset dei messaggi
+    setMessages([
+      { role: 'ai', content: 'Ciao! Sono il tuo assistente BI intelligente. Posso aiutarti ad analizzare dati, generare report e fornire insights approfonditi. Come posso supportarti oggi?' }
+    ]);
+
+    // Reset dell'input
+    setInput('');
+
+    console.log('Nuova chat creata con session_id:', newSessionId);
+  };
+
   const suggestions = [
-    { icon: BarChart3, text: "Analisi vendite Q4", color: "text-blue-600", bg: "bg-blue-100" },
-    { icon: LineChart, text: "Andamento annuale 2025", color: "text-purple-600", bg: "bg-purple-100" },
+    { icon: BarChart3, text: "Fatturato Q4 2025", color: "text-blue-600", bg: "bg-blue-100" },
+    { icon: LineChart, text: "Andamento fatturato 2025 (grafico a linee)", color: "text-purple-600", bg: "bg-purple-100" },
     { icon: PieChart, text: "Distribuzione clienti per Fatturato 2025", color: "text-orange-600", bg: "bg-orange-100" },
   ];
 
@@ -197,9 +222,19 @@ function App() {
             <p className="text-xs text-gray-500 font-medium">Powered by Momentum Digital</p>
           </div>
         </div>
-        <div className="flex items-center gap-2">
-          <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-          <span className="text-sm text-gray-500 font-medium">Denti Lorenzo</span>
+        <div className="flex items-center gap-4">
+          <button
+            onClick={handleNewChat}
+            className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-medium rounded-xl shadow-md hover:shadow-lg transition-all duration-200"
+            title="Inizia una nuova chat"
+          >
+            <Plus className="w-5 h-5" />
+            <span className="hidden sm:inline">Nuova Chat</span>
+          </button>
+          <div className="flex items-center gap-2">
+            <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+            <span className="text-sm text-gray-500 font-medium hidden md:inline">Denti Lorenzo</span>
+          </div>
         </div>
       </header>
 

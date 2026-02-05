@@ -11,3 +11,8 @@ flask
 numpy
 flask-cors
 reportlab
+mcp
+simple-salesforce
+uvicorn
+sse-starlette
+httpx

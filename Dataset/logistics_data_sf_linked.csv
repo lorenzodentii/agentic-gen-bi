@@ -1,0 +1,201 @@
+Order_ID,Account_Name,Order_Date,Shipping_Status,Warehouse_Location,Carrier,Estimated_Delivery,Actual_Delivery_Date,Shipping_Cost
+ORD-2026-2217,GenePoint,2026-01-21,Delivered,Singapore (SG),Maersk Line,2026-01-28,2026-01-30,380.12
+ORD-2026-7319,United Oil & Gas Corp.,2026-01-21,Delivered,Chicago (US),DHL Express,2026-01-30,2026-02-04,161.38
+ORD-2026-2484,United Oil & Gas Corp.,2026-01-21,Delivered,Chicago (US),DHL Express,2026-01-29,2026-02-02,244.09
+ORD-2026-5034,GenePoint,2026-01-21,Delivered,Singapore (SG),DHL Express,2026-02-04,2026-02-08,273.01
+ORD-2026-4452,Express Logistics and Transport,2026-01-20,Delivered,Singapore (SG),UPS,2026-01-31,2026-01-29,74.14
+ORD-2026-9075,Edge Communications,2026-01-19,Delivered,Milan (IT),UPS,2026-02-03,2026-02-06,386.43
+ORD-2026-1849,Pyramid Construction Inc.,2026-01-18,Held in Customs,Hamburg (DE),DHL Express,2026-01-27,,198.06
+ORD-2026-2708,Pyramid Construction Inc.,2026-01-18,Shipped,Hamburg (DE),Maersk Line,2026-01-30,,292.24
+ORD-2026-2825,GenePoint,2026-01-18,Processing,Singapore (SG),FedEx,2026-01-27,,285.23
+ORD-2026-3022,Grand Hotels & Resorts Ltd,2026-01-15,Delivered,Chicago (US),UPS,2026-01-24,2026-01-29,260.0
+ORD-2026-3022,Pyramid Construction Inc.,2026-01-14,Returned,Hamburg (DE),Maersk Line,2026-01-27,,87.12
+ORD-2026-5498,Pyramid Construction Inc.,2026-01-13,Shipped,Hamburg (DE),DHL Express,2026-01-28,,231.58
+ORD-2026-1529,Edge Communications,2026-01-11,Delivered,Milan (IT),DHL Express,2026-01-25,2026-01-30,350.13
+ORD-2026-4352,Pyramid Construction Inc.,2026-01-10,Returned,Hamburg (DE),DHL Express,2026-01-20,,470.03
+ORD-2026-9033,Express Logistics and Transport,2026-01-08,Held in Customs,Hamburg (DE),UPS,2026-01-18,,388.18
+ORD-2026-3120,Pyramid Construction Inc.,2026-01-07,Returned,Hamburg (DE),FedEx,2026-01-14,,199.61
+ORD-2026-8730,GenePoint,2026-01-06,Processing,Singapore (SG),FedEx,2026-01-12,,256.5
+ORD-2026-6923,Grand Hotels & Resorts Ltd,2026-01-06,Delivered,Milan (IT),Maersk Line,2026-01-21,2026-01-23,414.47
+ORD-2026-7306,Grand Hotels & Resorts Ltd,2026-01-05,Shipped,Milan (IT),FedEx,2026-01-17,,130.46
+ORD-2026-2549,Express Logistics and Transport,2026-01-05,Returned,Milan (IT),DHL Express,2026-01-16,,346.77
+ORD-2026-4314,GenePoint,2026-01-04,Processing,Singapore (SG),UPS,2026-01-13,,411.18
+ORD-2025-5709,Express Logistics and Transport,2025-12-31,Processing,Milan (IT),UPS,2026-01-15,,403.62
+ORD-2025-8775,United Oil & Gas Corp.,2025-12-31,Delivered,Chicago (US),UPS,2026-01-14,2026-01-17,451.84
+ORD-2025-9245,Dickenson plc,2025-12-31,Processing,Singapore (SG),DHL Express,2026-01-05,,88.58
+ORD-2025-8386,Dickenson plc,2025-12-30,Delivered,Chicago (US),UPS,2026-01-10,2026-01-14,440.15
+ORD-2025-9426,Express Logistics and Transport,2025-12-30,Shipped,Milan (IT),DHL Express,2026-01-14,,323.06
+ORD-2025-2363,Burlington Textiles Corp of America,2025-12-30,Processing,Chicago (US),FedEx,2026-01-06,,78.97
+ORD-2025-4388,Grand Hotels & Resorts Ltd,2025-12-29,Delivered,Hamburg (DE),DHL Express,2026-01-04,2026-01-05,254.07
+ORD-2025-7429,Dickenson plc,2025-12-29,Held in Customs,London (UK),Maersk Line,2026-01-07,,283.77
+ORD-2025-3150,Express Logistics and Transport,2025-12-29,Held in Customs,Milan (IT),UPS,2026-01-09,,323.25
+ORD-2025-2350,Express Logistics and Transport,2025-12-28,Delivered,Milan (IT),UPS,2026-01-03,2026-01-05,191.43
+ORD-2025-3251,United Oil & Gas Corp.,2025-12-28,Delivered,Chicago (US),UPS,2026-01-08,2026-01-12,294.35
+ORD-2025-1465,United Oil & Gas Corp.,2025-12-28,Delivered,Chicago (US),UPS,2026-01-10,2026-01-10,118.38
+ORD-2025-8043,Burlington Textiles Corp of America,2025-12-26,Delivered,Chicago (US),Maersk Line,2026-01-03,2026-01-07,378.41
+ORD-2025-6362,Express Logistics and Transport,2025-12-26,Processing,Chicago (US),Maersk Line,2026-01-05,,422.97
+ORD-2025-9236,Edge Communications,2025-12-25,Delivered,London (UK),UPS,2026-01-06,2026-01-05,362.79
+ORD-2025-3222,Dickenson plc,2025-12-23,Returned,Chicago (US),DHL Express,2026-01-02,,246.14
+ORD-2025-8147,United Oil & Gas Corp.,2025-12-22,Delivered,Chicago (US),UPS,2026-01-03,2026-01-01,227.32
+ORD-2025-9237,Edge Communications,2025-12-22,Shipped,Milan (IT),FedEx,2026-01-03,,490.64
+ORD-2025-1346,GenePoint,2025-12-21,Delivered,Singapore (SG),FedEx,2025-12-30,2025-12-29,143.91
+ORD-2025-2823,Burlington Textiles Corp of America,2025-12-20,Delivered,Hamburg (DE),FedEx,2025-12-28,2025-12-30,378.34
+ORD-2025-4676,Burlington Textiles Corp of America,2025-12-18,Held in Customs,Milan (IT),UPS,2026-01-01,,234.08
+ORD-2025-5903,Dickenson plc,2025-12-18,Returned,Hamburg (DE),UPS,2025-12-27,,305.96
+ORD-2025-8982,GenePoint,2025-12-14,Delivered,Singapore (SG),DHL Express,2025-12-19,2025-12-17,403.17
+ORD-2025-3594,United Oil & Gas Corp.,2025-12-13,Delivered,Chicago (US),Maersk Line,2025-12-26,2025-12-29,217.59
+ORD-2025-5344,Grand Hotels & Resorts Ltd,2025-12-12,Delivered,Milan (IT),DHL Express,2025-12-26,2025-12-27,409.12
+ORD-2025-5961,Pyramid Construction Inc.,2025-12-12,Held in Customs,Hamburg (DE),Maersk Line,2025-12-22,,234.12
+ORD-2025-1968,Burlington Textiles Corp of America,2025-12-11,Delivered,Milan (IT),FedEx,2025-12-17,2025-12-17,266.2
+ORD-2025-5392,Grand Hotels & Resorts Ltd,2025-12-10,Delivered,Milan (IT),Maersk Line,2025-12-18,2025-12-17,63.15
+ORD-2025-6524,Edge Communications,2025-12-09,Delivered,Singapore (SG),Maersk Line,2025-12-19,2025-12-23,406.53
+ORD-2025-9751,GenePoint,2025-12-06,Delivered,Singapore (SG),UPS,2025-12-19,2025-12-21,214.67
+ORD-2025-8245,Dickenson plc,2025-11-30,Shipped,Milan (IT),Maersk Line,2025-12-11,,246.61
+ORD-2025-4257,Grand Hotels & Resorts Ltd,2025-11-29,Processing,Hamburg (DE),UPS,2025-12-09,,410.01
+ORD-2025-2398,Edge Communications,2025-11-29,Returned,Hamburg (DE),FedEx,2025-12-04,,73.4
+ORD-2025-5768,Express Logistics and Transport,2025-11-28,Held in Customs,Singapore (SG),DHL Express,2025-12-12,,458.69
+ORD-2025-6796,Grand Hotels & Resorts Ltd,2025-11-28,Processing,Hamburg (DE),UPS,2025-12-05,,167.04
+ORD-2025-1243,Burlington Textiles Corp of America,2025-11-26,Shipped,Milan (IT),DHL Express,2025-12-06,,414.41
+ORD-2025-3425,GenePoint,2025-11-26,Delivered,Singapore (SG),DHL Express,2025-12-02,2025-11-30,436.47
+ORD-2025-4271,GenePoint,2025-11-25,Delivered,Singapore (SG),FedEx,2025-12-02,2025-12-04,225.72
+ORD-2025-3919,Pyramid Construction Inc.,2025-11-25,Processing,Hamburg (DE),DHL Express,2025-12-06,,314.84
+ORD-2025-2744,Edge Communications,2025-11-25,Delivered,London (UK),FedEx,2025-12-06,2025-12-04,165.56
+ORD-2025-9485,Express Logistics and Transport,2025-11-24,Delivered,Milan (IT),Maersk Line,2025-12-09,2025-12-12,373.07
+ORD-2025-7031,Express Logistics and Transport,2025-11-22,Delivered,Singapore (SG),DHL Express,2025-12-03,2025-12-03,237.36
+ORD-2025-9433,Grand Hotels & Resorts Ltd,2025-11-22,Delivered,Hamburg (DE),DHL Express,2025-12-07,2025-12-07,234.07
+ORD-2025-7093,Grand Hotels & Resorts Ltd,2025-11-22,Shipped,Milan (IT),DHL Express,2025-12-04,,63.37
+ORD-2025-1987,GenePoint,2025-11-22,Delivered,Singapore (SG),DHL Express,2025-12-03,2025-12-05,395.92
+ORD-2025-5917,Dickenson plc,2025-11-19,Held in Customs,Chicago (US),Maersk Line,2025-11-28,,426.89
+ORD-2025-7299,Edge Communications,2025-11-19,Delivered,Hamburg (DE),DHL Express,2025-11-28,2025-12-01,84.18
+ORD-2025-8067,Express Logistics and Transport,2025-11-19,Processing,London (UK),DHL Express,2025-11-27,,246.42
+ORD-2025-8481,Grand Hotels & Resorts Ltd,2025-11-19,Shipped,Singapore (SG),DHL Express,2025-11-28,,299.17
+ORD-2025-8620,Burlington Textiles Corp of America,2025-11-18,Processing,Milan (IT),Maersk Line,2025-11-30,,289.86
+ORD-2025-6826,Grand Hotels & Resorts Ltd,2025-11-18,Shipped,Singapore (SG),FedEx,2025-11-27,,477.73
+ORD-2025-4460,GenePoint,2025-11-17,Delivered,Singapore (SG),UPS,2025-11-27,2025-12-02,113.46
+ORD-2025-3022,United Oil & Gas Corp.,2025-11-17,Delivered,Chicago (US),UPS,2025-11-24,2025-11-28,84.31
+ORD-2025-8751,Burlington Textiles Corp of America,2025-11-15,Processing,Chicago (US),FedEx,2025-11-21,,251.38
+ORD-2025-1660,United Oil & Gas Corp.,2025-11-11,Delivered,Chicago (US),FedEx,2025-11-19,2025-11-23,436.03
+ORD-2025-1634,Grand Hotels & Resorts Ltd,2025-11-10,Shipped,London (UK),DHL Express,2025-11-18,,340.54
+ORD-2025-9372,GenePoint,2025-11-08,Delivered,Singapore (SG),UPS,2025-11-19,2025-11-18,254.84
+ORD-2025-5120,Grand Hotels & Resorts Ltd,2025-11-08,Shipped,London (UK),DHL Express,2025-11-19,,229.66
+ORD-2025-1257,Dickenson plc,2025-11-07,Shipped,Milan (IT),DHL Express,2025-11-22,,223.09
+ORD-2025-1122,Dickenson plc,2025-11-07,Returned,Hamburg (DE),FedEx,2025-11-20,,61.03
+ORD-2025-9735,United Oil & Gas Corp.,2025-11-07,Delivered,Chicago (US),DHL Express,2025-11-16,2025-11-19,188.04
+ORD-2025-1417,Edge Communications,2025-11-06,Delivered,Chicago (US),UPS,2025-11-12,2025-11-15,110.65
+ORD-2025-7914,Pyramid Construction Inc.,2025-11-05,Returned,Hamburg (DE),FedEx,2025-11-18,,382.8
+ORD-2025-7766,United Oil & Gas Corp.,2025-11-03,Delivered,Chicago (US),Maersk Line,2025-11-08,2025-11-09,116.14
+ORD-2025-3039,GenePoint,2025-11-02,Delivered,Singapore (SG),FedEx,2025-11-08,2025-11-07,281.48
+ORD-2025-4442,Dickenson plc,2025-11-02,Delivered,London (UK),Maersk Line,2025-11-16,2025-11-17,72.02
+ORD-2025-8345,Burlington Textiles Corp of America,2025-11-01,Delivered,Chicago (US),DHL Express,2025-11-08,2025-11-06,399.04
+ORD-2025-9098,Dickenson plc,2025-10-31,Shipped,Singapore (SG),UPS,2025-11-10,,114.68
+ORD-2025-6142,Grand Hotels & Resorts Ltd,2025-10-30,Delivered,Chicago (US),Maersk Line,2025-11-13,2025-11-14,294.99
+ORD-2025-1927,Grand Hotels & Resorts Ltd,2025-10-30,Shipped,Hamburg (DE),Maersk Line,2025-11-09,,58.66
+ORD-2025-1089,United Oil & Gas Corp.,2025-10-28,Delivered,Chicago (US),DHL Express,2025-11-03,2025-11-03,432.44
+ORD-2025-5432,Express Logistics and Transport,2025-10-27,Delivered,Singapore (SG),UPS,2025-11-03,2025-11-05,468.26
+ORD-2025-6485,Grand Hotels & Resorts Ltd,2025-10-26,Delivered,London (UK),Maersk Line,2025-11-08,2025-11-10,300.14
+ORD-2025-7466,Burlington Textiles Corp of America,2025-10-25,Delivered,Milan (IT),DHL Express,2025-11-06,2025-11-08,256.8
+ORD-2025-1900,Grand Hotels & Resorts Ltd,2025-10-24,Delivered,London (UK),DHL Express,2025-11-01,2025-10-31,190.62
+ORD-2025-5831,GenePoint,2025-10-24,Processing,Singapore (SG),DHL Express,2025-10-31,,489.54
+ORD-2025-4591,Express Logistics and Transport,2025-10-23,Processing,Hamburg (DE),FedEx,2025-11-01,,84.29
+ORD-2025-9934,Express Logistics and Transport,2025-10-22,Delivered,London (UK),DHL Express,2025-11-05,2025-11-08,396.59
+ORD-2025-1679,Burlington Textiles Corp of America,2025-10-20,Delivered,Milan (IT),DHL Express,2025-11-01,2025-10-31,306.66
+ORD-2025-4659,GenePoint,2025-10-18,Delivered,Singapore (SG),FedEx,2025-10-29,2025-11-02,308.24
+ORD-2025-8296,Express Logistics and Transport,2025-10-18,Shipped,Singapore (SG),UPS,2025-11-02,,108.99
+ORD-2025-2254,United Oil & Gas Corp.,2025-10-16,Delivered,Chicago (US),DHL Express,2025-10-31,2025-10-31,93.9
+ORD-2025-9420,Pyramid Construction Inc.,2025-10-15,Delivered,Hamburg (DE),FedEx,2025-10-30,2025-11-03,186.2
+ORD-2025-8643,Burlington Textiles Corp of America,2025-10-15,Shipped,Milan (IT),UPS,2025-10-21,,52.66
+ORD-2025-5870,Pyramid Construction Inc.,2025-10-14,Held in Customs,Hamburg (DE),DHL Express,2025-10-20,,386.9
+ORD-2025-3950,Edge Communications,2025-10-14,Delivered,Milan (IT),FedEx,2025-10-23,2025-10-25,100.92
+ORD-2025-4905,Dickenson plc,2025-10-14,Delivered,Singapore (SG),DHL Express,2025-10-22,2025-10-23,212.11
+ORD-2025-9822,Pyramid Construction Inc.,2025-10-13,Held in Customs,Hamburg (DE),Maersk Line,2025-10-23,,224.32
+ORD-2025-2471,Express Logistics and Transport,2025-10-12,Delivered,London (UK),FedEx,2025-10-19,2025-10-20,276.13
+ORD-2025-3472,GenePoint,2025-10-11,Delivered,Singapore (SG),DHL Express,2025-10-22,2025-10-22,314.17
+ORD-2025-5304,Burlington Textiles Corp of America,2025-10-11,Delivered,Singapore (SG),UPS,2025-10-19,2025-10-18,128.22
+ORD-2025-4286,United Oil & Gas Corp.,2025-10-11,Delivered,Chicago (US),Maersk Line,2025-10-20,2025-10-18,101.71
+ORD-2025-9663,Pyramid Construction Inc.,2025-10-11,Returned,Hamburg (DE),FedEx,2025-10-17,,289.73
+ORD-2025-8758,Grand Hotels & Resorts Ltd,2025-10-11,Delivered,Singapore (SG),DHL Express,2025-10-17,2025-10-21,125.44
+ORD-2025-8363,Grand Hotels & Resorts Ltd,2025-10-11,Shipped,Milan (IT),DHL Express,2025-10-19,,406.58
+ORD-2025-2750,Dickenson plc,2025-10-10,Processing,Hamburg (DE),DHL Express,2025-10-19,,120.47
+ORD-2025-1956,GenePoint,2025-10-08,Delivered,Singapore (SG),Maersk Line,2025-10-19,2025-10-18,492.16
+ORD-2025-4130,Express Logistics and Transport,2025-10-08,Shipped,Hamburg (DE),DHL Express,2025-10-22,,353.57
+ORD-2025-6897,GenePoint,2025-10-05,Delivered,Singapore (SG),Maersk Line,2025-10-15,2025-10-19,170.05
+ORD-2025-2724,Edge Communications,2025-10-05,Processing,Chicago (US),Maersk Line,2025-10-15,,115.29
+ORD-2025-5007,Edge Communications,2025-10-04,Returned,Chicago (US),DHL Express,2025-10-16,,280.95
+ORD-2025-5440,United Oil & Gas Corp.,2025-10-04,Delivered,Chicago (US),Maersk Line,2025-10-13,2025-10-17,352.43
+ORD-2025-3390,United Oil & Gas Corp.,2025-10-03,Delivered,Chicago (US),FedEx,2025-10-17,2025-10-15,216.99
+ORD-2025-4145,Pyramid Construction Inc.,2025-10-02,Delivered,Hamburg (DE),Maersk Line,2025-10-11,2025-10-12,78.3
+ORD-2025-8830,Burlington Textiles Corp of America,2025-10-02,Delivered,Singapore (SG),DHL Express,2025-10-13,2025-10-14,442.5
+ORD-2025-3371,Express Logistics and Transport,2025-10-02,Delivered,Chicago (US),DHL Express,2025-10-14,2025-10-14,265.6
+ORD-2025-8488,GenePoint,2025-10-02,Processing,Singapore (SG),FedEx,2025-10-08,,440.14
+ORD-2025-5573,Burlington Textiles Corp of America,2025-10-01,Shipped,Hamburg (DE),FedEx,2025-10-16,,310.81
+ORD-2025-7567,Pyramid Construction Inc.,2025-10-01,Held in Customs,Hamburg (DE),DHL Express,2025-10-11,,317.69
+ORD-2025-1068,Dickenson plc,2025-09-30,Delivered,Chicago (US),DHL Express,2025-10-13,2025-10-14,246.28
+ORD-2025-4231,Edge Communications,2025-09-30,Returned,Hamburg (DE),DHL Express,2025-10-14,,77.87
+ORD-2025-3759,Edge Communications,2025-09-30,Shipped,London (UK),UPS,2025-10-12,,189.31
+ORD-2025-9068,United Oil & Gas Corp.,2025-09-29,Delivered,Chicago (US),DHL Express,2025-10-09,2025-10-13,290.65
+ORD-2025-3023,United Oil & Gas Corp.,2025-09-28,Delivered,Chicago (US),FedEx,2025-10-12,2025-10-17,243.53
+ORD-2025-5876,Edge Communications,2025-09-28,Delivered,Hamburg (DE),DHL Express,2025-10-03,2025-10-08,481.33
+ORD-2025-6034,Dickenson plc,2025-09-27,Shipped,Hamburg (DE),Maersk Line,2025-10-11,,177.46
+ORD-2025-3984,Edge Communications,2025-09-27,Delivered,London (UK),DHL Express,2025-10-05,2025-10-09,157.01
+ORD-2025-8001,Pyramid Construction Inc.,2025-09-26,Held in Customs,Hamburg (DE),DHL Express,2025-10-01,,467.52
+ORD-2025-6766,Pyramid Construction Inc.,2025-09-26,Held in Customs,Hamburg (DE),FedEx,2025-10-01,,110.47
+ORD-2025-7592,GenePoint,2025-09-25,Processing,Singapore (SG),UPS,2025-10-08,,353.15
+ORD-2025-1038,Edge Communications,2025-09-25,Processing,Hamburg (DE),Maersk Line,2025-10-09,,323.18
+ORD-2025-6827,Edge Communications,2025-09-25,Delivered,Milan (IT),Maersk Line,2025-09-30,2025-10-04,134.0
+ORD-2025-7876,Grand Hotels & Resorts Ltd,2025-09-23,Shipped,Hamburg (DE),UPS,2025-10-04,,407.53
+ORD-2025-3633,Burlington Textiles Corp of America,2025-09-23,Delivered,Hamburg (DE),DHL Express,2025-10-07,2025-10-09,159.42
+ORD-2025-6587,United Oil & Gas Corp.,2025-09-21,Delivered,Chicago (US),FedEx,2025-10-02,2025-10-07,197.64
+ORD-2025-5427,Express Logistics and Transport,2025-09-20,Shipped,Singapore (SG),FedEx,2025-09-27,,116.55
+ORD-2025-1657,Edge Communications,2025-09-17,Delivered,Milan (IT),Maersk Line,2025-09-23,2025-09-27,473.38
+ORD-2025-8107,Pyramid Construction Inc.,2025-09-16,Held in Customs,Hamburg (DE),Maersk Line,2025-09-24,,156.77
+ORD-2025-9698,Grand Hotels & Resorts Ltd,2025-09-14,Shipped,London (UK),UPS,2025-09-22,,224.5
+ORD-2025-2092,United Oil & Gas Corp.,2025-09-12,Delivered,Chicago (US),FedEx,2025-09-21,2025-09-24,493.65
+ORD-2025-9095,United Oil & Gas Corp.,2025-09-11,Delivered,Chicago (US),FedEx,2025-09-17,2025-09-21,476.52
+ORD-2025-6395,Pyramid Construction Inc.,2025-09-09,Returned,Hamburg (DE),FedEx,2025-09-20,,359.6
+ORD-2025-4187,Grand Hotels & Resorts Ltd,2025-09-09,Delivered,Singapore (SG),UPS,2025-09-24,2025-09-28,85.83
+ORD-2025-5374,Burlington Textiles Corp of America,2025-09-07,Held in Customs,Milan (IT),DHL Express,2025-09-20,,148.76
+ORD-2025-3027,GenePoint,2025-09-07,Delivered,Singapore (SG),Maersk Line,2025-09-16,2025-09-19,50.58
+ORD-2025-9374,Burlington Textiles Corp of America,2025-09-05,Delivered,Singapore (SG),FedEx,2025-09-15,2025-09-13,312.28
+ORD-2025-2938,Burlington Textiles Corp of America,2025-09-05,Delivered,Milan (IT),Maersk Line,2025-09-14,2025-09-14,396.84
+ORD-2025-2047,Pyramid Construction Inc.,2025-09-04,Returned,Hamburg (DE),DHL Express,2025-09-11,,107.11
+ORD-2025-5345,Dickenson plc,2025-09-02,Delivered,Singapore (SG),FedEx,2025-09-13,2025-09-14,314.41
+ORD-2025-3494,Burlington Textiles Corp of America,2025-09-02,Delivered,London (UK),FedEx,2025-09-12,2025-09-17,181.96
+ORD-2025-1601,Edge Communications,2025-08-31,Shipped,Chicago (US),UPS,2025-09-13,,291.31
+ORD-2025-8963,United Oil & Gas Corp.,2025-08-31,Delivered,Chicago (US),UPS,2025-09-06,2025-09-08,86.9
+ORD-2025-7080,Express Logistics and Transport,2025-08-30,Held in Customs,Chicago (US),DHL Express,2025-09-10,,271.26
+ORD-2025-7379,United Oil & Gas Corp.,2025-08-29,Delivered,Chicago (US),UPS,2025-09-13,2025-09-18,188.59
+ORD-2025-1673,Express Logistics and Transport,2025-08-29,Delivered,Singapore (SG),DHL Express,2025-09-12,2025-09-12,154.64
+ORD-2025-3144,Express Logistics and Transport,2025-08-27,Shipped,Chicago (US),DHL Express,2025-09-11,,235.84
+ORD-2025-3093,Grand Hotels & Resorts Ltd,2025-08-26,Shipped,London (UK),DHL Express,2025-09-07,,216.83
+ORD-2025-3463,Pyramid Construction Inc.,2025-08-25,Held in Customs,Hamburg (DE),DHL Express,2025-09-03,,253.72
+ORD-2025-5619,United Oil & Gas Corp.,2025-08-25,Delivered,Chicago (US),UPS,2025-09-04,2025-09-05,223.57
+ORD-2025-2509,Dickenson plc,2025-08-23,Delivered,Milan (IT),DHL Express,2025-08-28,2025-08-26,452.91
+ORD-2025-5935,Dickenson plc,2025-08-21,Delivered,Hamburg (DE),UPS,2025-09-02,2025-09-07,264.38
+ORD-2025-9512,Dickenson plc,2025-08-20,Delivered,Singapore (SG),FedEx,2025-08-26,2025-08-30,400.28
+ORD-2025-8848,United Oil & Gas Corp.,2025-08-20,Delivered,Chicago (US),DHL Express,2025-08-26,2025-08-31,201.06
+ORD-2025-2466,Express Logistics and Transport,2025-08-18,Shipped,Milan (IT),UPS,2025-08-24,,251.89
+ORD-2025-2559,GenePoint,2025-08-16,Delivered,Singapore (SG),UPS,2025-08-31,2025-08-31,172.98
+ORD-2025-2260,United Oil & Gas Corp.,2025-08-15,Delivered,Chicago (US),FedEx,2025-08-23,2025-08-27,286.92
+ORD-2025-1060,Pyramid Construction Inc.,2025-08-15,Held in Customs,Hamburg (DE),FedEx,2025-08-29,,175.58
+ORD-2025-9372,Dickenson plc,2025-08-15,Delivered,London (UK),DHL Express,2025-08-24,2025-08-29,243.04
+ORD-2025-5361,GenePoint,2025-08-13,Delivered,Singapore (SG),DHL Express,2025-08-23,2025-08-27,485.79
+ORD-2025-8229,Dickenson plc,2025-08-11,Held in Customs,London (UK),Maersk Line,2025-08-17,,53.27
+ORD-2025-5018,GenePoint,2025-08-11,Processing,Singapore (SG),FedEx,2025-08-21,,165.05
+ORD-2025-4861,Grand Hotels & Resorts Ltd,2025-08-10,Shipped,Chicago (US),Maersk Line,2025-08-16,,455.51
+ORD-2025-6193,Grand Hotels & Resorts Ltd,2025-08-10,Delivered,London (UK),Maersk Line,2025-08-20,2025-08-19,394.54
+ORD-2025-4364,Edge Communications,2025-08-09,Shipped,Chicago (US),Maersk Line,2025-08-14,,117.52
+ORD-2025-6770,Edge Communications,2025-08-09,Shipped,Hamburg (DE),Maersk Line,2025-08-15,,386.16
+ORD-2025-5118,Express Logistics and Transport,2025-08-09,Shipped,Chicago (US),Maersk Line,2025-08-23,,70.14
+ORD-2025-2975,Grand Hotels & Resorts Ltd,2025-08-08,Shipped,London (UK),UPS,2025-08-19,,266.38
+ORD-2025-2602,Pyramid Construction Inc.,2025-08-07,Held in Customs,Hamburg (DE),FedEx,2025-08-22,,146.45
+ORD-2025-4379,Edge Communications,2025-08-07,Shipped,Milan (IT),FedEx,2025-08-13,,288.7
+ORD-2025-7683,Express Logistics and Transport,2025-08-05,Delivered,Milan (IT),DHL Express,2025-08-13,2025-08-16,279.35
+ORD-2025-5117,Edge Communications,2025-08-05,Returned,Hamburg (DE),UPS,2025-08-16,,91.39
+ORD-2025-4416,Dickenson plc,2025-08-03,Shipped,Chicago (US),UPS,2025-08-08,,267.97
+ORD-2025-6508,Burlington Textiles Corp of America,2025-08-01,Delivered,Hamburg (DE),Maersk Line,2025-08-13,2025-08-12,423.17
+ORD-2025-7468,Dickenson plc,2025-08-01,Delivered,Milan (IT),Maersk Line,2025-08-11,2025-08-16,457.28
+ORD-2025-7906,Dickenson plc,2025-07-31,Delivered,Hamburg (DE),FedEx,2025-08-15,2025-08-20,108.45
+ORD-2025-5176,Burlington Textiles Corp of America,2025-07-31,Shipped,London (UK),FedEx,2025-08-12,,227.58
+ORD-2025-2938,United Oil & Gas Corp.,2025-07-29,Delivered,Chicago (US),DHL Express,2025-08-05,2025-08-04,352.38
+ORD-2025-3150,Edge Communications,2025-07-27,Held in Customs,Milan (IT),Maersk Line,2025-08-05,,476.87
+ORD-2025-2929,Express Logistics and Transport,2025-07-25,Shipped,Milan (IT),DHL Express,2025-07-31,,433.34
